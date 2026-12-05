@@ -1,3 +1,7 @@
+# DEPRECATED
+
+This package is deprecated and no longer maintained. On modern runtimes, native `Error` objects can preserve a cause chain and you can configure your logging library to serialize them appropriately.
+
 # `run-time-error`
 
 [![Available from NPM](https://img.shields.io/npm/v/run-time-error.svg?maxAge=900)](https://www.npmjs.com/package/run-time-error)
